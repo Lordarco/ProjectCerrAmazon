@@ -1,0 +1,54 @@
+/* Antigos atributos style="". !important mantém a precedência que o inline tinha. */
+.u-d8e456 {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+.u-2d8b24 {
+  padding: 120px 20px 40px 20px !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+.u-7a6217 {
+  padding: 88px 20px 40px 20px !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+.u-009d28 {
+  padding: 110px 20px 40px 20px !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+.u-3eff8d {
+  padding: 20px 20px 40px 20px !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+.u-63d890 {
+  padding: 20px 20px 20px 20px !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+.u-599b13 {
+  padding: 80px 20px 40px 20px !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+.u-747dad {
+  padding: 0 20px 20px 20px !important;
+}
+.u-b784f3 {
+  padding: 70px 20px 40px 20px !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+.u-9d35ee {
+  background-image: url('../assets/images/foto2.webp') !important;
+}
+.u-bd6846 {
+  background-image: url('../assets/images/foto3.webp') !important;
+}

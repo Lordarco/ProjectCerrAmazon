@@ -1,0 +1,91 @@
+      #conteudo .section {
+        padding-bottom: 20px;
+      }
+      #conteudo .section-heading {
+        margin-bottom: 0;
+      }
+      .carrossel-secao {
+        max-width: 800px;
+        margin: 24px auto 0 auto;
+      }
+      .carrossel-secao h3 {
+        font-size: 1.4rem;
+        margin-bottom: 8px;
+        color: #fff;
+      }
+      .carrossel-secao p.legenda {
+        color: var(--text-muted, #999);
+        margin-bottom: 20px;
+      }
+      .carrossel {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        overflow: hidden;
+        border-radius: 8px;
+        background: #111;
+      }
+      .carrossel-slide {
+        position: absolute;
+        inset: 0;
+        background-size: cover;
+        background-position: center;
+        opacity: 0;
+        transition: opacity 0.6s ease;
+      }
+      .carrossel-slide.ativo {
+        opacity: 1;
+      }
+      .carrossel-nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(0, 0, 0, 0.5);
+        color: #fff;
+        border: none;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        cursor: pointer;
+        font-size: 1.1rem;
+        z-index: 2;
+      }
+      .carrossel-nav:hover {
+        background: rgba(0, 0, 0, 0.8);
+      }
+      .carrossel-nav.anterior {
+        left: 10px;
+      }
+      .carrossel-nav.proximo {
+        right: 10px;
+      }
+      .carrossel-dots {
+        position: absolute;
+        bottom: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 6px;
+        z-index: 2;
+      }
+      .carrossel-dots .dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.4);
+        cursor: pointer;
+      }
+      .carrossel-dots .dot.ativo {
+        background: #fff;
+      }
+      .carrossel-loading {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text-muted, #999);
+        font-size: 0.8rem;
+        z-index: 1;
+      }
+    

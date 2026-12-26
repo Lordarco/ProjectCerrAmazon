@@ -1,0 +1,54 @@
+      main#conteudo {
+        padding: 88px 20px 40px 20px !important;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      #conteudo .section {
+        padding-bottom: 20px;
+      }
+      #conteudo .section-heading {
+        margin-bottom: 24px;
+      }
+      .lista-equipe {
+        max-width: 800px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .categoria-titulo {
+        font-size: 1.4rem;
+        color: #fff;
+        margin-top: 30px;
+        margin-bottom: 10px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        padding-bottom: 8px;
+      }
+      .membro-card {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        background: #111;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 16px 20px;
+        border-radius: 8px;
+      }
+      .membro-avatar {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        object-fit: cover;
+        flex-shrink: 0;
+        background-color: #222;
+      }
+      .membro-info h3 {
+        font-size: 1.2rem;
+        margin-bottom: 4px;
+        color: #fff;
+      }
+      .membro-info p {
+        color: var(--text-muted, #999);
+        font-size: 0.95rem;
+        margin: 0;
+      }
+    
